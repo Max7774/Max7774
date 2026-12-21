@@ -1,42 +1,46 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="100" />
-<div id="badges">
-    <a href="https://t.me/Max_Grush">
-  <img src="https://img.shields.io/badge/-Telegram-blue?logo=telegram&logoColor=white&style=for-the-badge" alt="Telegram"/>
-  </a>
-   <a href="https://instagram.com/max_longboard_co?igshid=YmMyMTA2M2Y=">
-  <img src="https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-      </a>
-</div>
-  <div id="header" align="center">
-    My Stack: 
-  </div>
-  <div>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/solidity/solidity-original.svg" title="Solidity" alt="Solidity" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-plain-wordmark.svg" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/bitbucket/bitbucket-original-wordmark.svg" title="Bitbucket" alt="Bitbucket" width="40" height="40"/>&nbsp;
-     <img src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg" title="NestJS" alt="NestJS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/sequelize/sequelize-plain-wordmark.svg" title="Sequelize" alt="Sequelize" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original-wordmark.svg" title="NextJS" alt="NextJS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original-wordmark.svg" title="Jira" alt="Jira" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" title="Nginx" **alt="Nginx" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" title="Tailwindcss" **alt="Tailwindcss" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/yarn/yarn-original.svg" title="Yarn" **alt="Yarn" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/prisma/prisma-original.svg" title="Prisma" **alt="Prisma" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" title="Jenkins" **alt="Jenkins" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" **alt="Docker" width="40" height="40"/>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/vitejs/vitejs-original.svg" title="Vitejs" **alt="Vitejs" width="40" height="40"/>
-</div>
-  </div>
+![Pixel art of a lakeside fuel station at sunset, with 7774 on the sign](assets/station.png)
+
+# Maksim Grushetskii
+
+**Full-stack engineer** · 6+ years<br>
+Moscow · [Telegram](https://t.me/Max_Grush) · [Instagram](https://www.instagram.com/max_longboard_co/)
+
+I built [FuelManager](https://f-manager.ru/) and brought its first customer on board. At **Sberbank**, I designed a mobile testing service and set up the release process for a **team of 15**.
+
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/stack-mobile.png">
+  <img src="assets/stack.png" width="100%" alt="Frontend — TypeScript, React, Next.js, Redux, Vite. Backend — Node.js, NestJS, Python, FastAPI, Go. Mobile and testing — Kotlin, Android, SwiftUI, React Native, Appium. Data and operations — PostgreSQL, Redis, Docker, Jenkins, Grafana.">
+</picture>
+
+## <img src="assets/fuel.png" width="28" height="28" align="absmiddle" alt=""> FuelManager
+
+I lead development and run the platform day to day. Fuel stations use it to bill clients under contract, and fleet managers use it to track fuel card spending.
+
+- **Fuel card checks** — I connected Android terminals to the web portal through a shared API. In a test environment, I cut median API response time from **275 ms to 23 ms** when checking 30 limits in one request.
+- **Fleet onboarding** — Managers can import vehicle lists from Word and assign cards automatically.
+- **Pulse** — I built an iOS app in SwiftUI so station managers can check active shifts, terminal status and daily sales on the go.
+
+## <img src="assets/lab.png" width="28" height="28" align="absmiddle" alt=""> Sberbank
+
+Our mobile testing service lets engineers reserve real phones and run tests remotely. I write tests for calls between iOS and Android devices. I also automated log analysis and integrated AI agents and MCP into our workflow.
+
+I design the architecture of two services, review code and coordinate integrations with other teams. I’ve shipped **20+ releases** across both services and automated deployments to three environments with Jenkins.
+
+## <img src="assets/tracker.png" width="28" height="28" align="absmiddle" alt=""> Tracker
+
+I’m prototyping a tool that coordinates local AI agents across repositories. If one agent changes an API and another updates the client, Tracker should verify that the two still work together.
+
+## <img src="assets/code.png" width="28" height="28" align="absmiddle" alt=""> Public code
+
+- [Meta Shop](https://github.com/Max7774/Meta-shop) · An online farmers’ market built with React and NestJS.
+- [Longboard Shop](https://github.com/Max7774/Longboard-shop) · A Next.js store with product reviews and order history.
+- [URL Shortener](https://github.com/Max7774/url_shortener) · A tool that turns a CSV of URLs into short links.
+
+<details>
+<summary><strong>More tools I use</strong></summary>
+
+- **Data** — SQL and Prisma for queries and schema changes.
+- **Infrastructure** — Linux, Nginx, Docker Compose and GitLab CI for running and deploying services.
+- **Automation** — AI agents and the Model Context Protocol (MCP) for development and testing.
+
+</details>
