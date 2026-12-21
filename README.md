@@ -7,6 +7,11 @@ Moscow · [Telegram](https://t.me/Max_Grush) · [Instagram](https://www.instagra
 
 I built [FuelManager](https://f-manager.ru/) and brought its first customer on board. At **Sberbank**, I designed a mobile testing service and set up the release process for a **team of 15**.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/stack-mobile.png">
+  <img src="assets/stack.png" width="100%" alt="Frontend — TypeScript, React, Next.js, Redux, Vite. Backend — Node.js, NestJS, Python, FastAPI, Go. Mobile and testing — Kotlin, Android, SwiftUI, React Native, Appium. Data and operations — PostgreSQL, Redis, Docker, Jenkins, Grafana.">
+</picture>
+
 ## <img src="assets/fuel.png" width="28" height="28" align="absmiddle" alt=""> FuelManager
 
 I lead development and run the platform day to day. Fuel stations use it to bill clients under contract, and fleet managers use it to track fuel card spending.
@@ -32,12 +37,10 @@ I’m prototyping a tool that coordinates local AI agents across repositories. I
 - [URL Shortener](https://github.com/Max7774/url_shortener) · A tool that turns a CSV of URLs into short links.
 
 <details>
-<summary><strong>Languages &amp; tools</strong></summary>
+<summary><strong>More tools I use</strong></summary>
 
-- **Web & APIs** — TypeScript, React, Node.js, NestJS, Python, FastAPI, Go
-- **Data** — PostgreSQL, Redis, Prisma
-- **Mobile & testing** — Kotlin, SwiftUI, React Native, Appium
-- **Infrastructure** — Linux, Docker Compose, Nginx, Jenkins, GitLab CI, Grafana
-- **Automation** — AI agents, Model Context Protocol (MCP)
+- **Data** — SQL and Prisma for queries and schema changes.
+- **Infrastructure** — Linux, Nginx, Docker Compose and GitLab CI for running and deploying services.
+- **Automation** — AI agents and the Model Context Protocol (MCP) for development and testing.
 
 </details>
